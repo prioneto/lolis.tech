@@ -15,7 +15,7 @@ const experiences = [
   },
   {
     title: "Software Engineer",
-    company: "Stamina Technologies Limited",
+    company: "Stamina Technologies Ltd",
     logo: "/logos/stamina.png",
     location: "Remote",
     type: "Full time",
@@ -42,7 +42,7 @@ const experiences = [
     location: "Hybrid",
     type: "Part time",
     dates: "Jan 2025 – Jun 2025",
-    description: "Maintained a content-management and analytics platform used by media companies including CNN, DPG, and NU.nl.",
+    description: "Led development and maintenance of a cloud-based content-management and analytics platform used by media companies including CNN, DPG, and NU.nl.",
     technologies: ["React", "Next.js", "Node.js", "MySQL", "Tailwind CSS", "AWS", "TypeScript"],
     link: "https://denda-corporate.com/",
   },
