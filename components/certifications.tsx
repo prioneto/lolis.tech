@@ -16,21 +16,11 @@ interface PortfolioItem {
 
 const credentials: PortfolioItem[] = [
   {
-    title: "Cyber Security (CSE) – SPECTRO",
-    issuer: "EIT Digital Master School",
-    logo: "/logos/eit-digital.png",
-    date: "2025 – 2026",
-    description: "Double-degree programme in cyber security, with the University of Twente as the entry university and the University of Trento as the exit university.",
-    status: "Completed",
-    link: "https://www.utwente.nl/en/education/master/programmes/computer-science/specialisation/cyber-security/",
-    linkLabel: "Visit programme",
-  },
-  {
     title: "MSc Computer Science – Cyber Security",
     issuer: "University of Twente",
     logo: "/logos/utwente.png",
     date: "2025 – 2027",
-    description: "Master's programme focused on cyber security, secure systems, and software engineering.",
+    description: "Master's programme focused on cyber security, secure systems, and software engineering. I followed the first year (2025–2026) within the EIT Digital Master School (Cyber Security, SPECTRO track) and completed its courses, then continued the second year in the regular UT programme.",
     status: "Ongoing",
     link: "https://www.utwente.nl/en/education/master/programmes/computer-science/",
     linkLabel: "Visit programme",

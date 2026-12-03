@@ -3,6 +3,17 @@ import { OrganizationLogo } from "./organization-logo";
 
 const experiences = [
   {
+    title: "Teaching Assistant",
+    company: "University of Twente",
+    logo: "/logos/utwente.png",
+    location: "Enschede",
+    type: "Part time",
+    dates: "Sep 2026 – Nov 2026",
+    description: "Supported students with assignments and projects in C and operating systems, combining technical guidance with mentoring.",
+    technologies: ["C", "Operating Systems", "Mentoring"],
+    link: "https://www.utwente.nl/en/",
+  },
+  {
     title: "Software Engineer",
     company: "Stamina Technologies Limited",
     logo: "/logos/stamina.png",
