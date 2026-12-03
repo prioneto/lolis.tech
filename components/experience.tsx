@@ -51,7 +51,7 @@ const experiences = [
     company: "Note-Bridge",
     logo: "/logos/note-bridge.png",
     location: "Hybrid",
-    type: "Full time",
+    type: "Intern → Part time",
     dates: "Apr 2023 – Sep 2024",
     description: "Developed and maintained a platform that helped students find and book lessons with teachers.",
     technologies: ["Next.js", "TypeScript", "Supabase", "Stripe", "Tailwind CSS"],
